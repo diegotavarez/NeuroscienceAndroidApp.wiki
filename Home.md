@@ -1,6 +1,6 @@
 #Neuroscience Efficient Coding App
 
-##Key Contributers: Carlee Bettler, Laryssa Seabra, Diego Tavares, Anne Zhao 
+##Contributers: Carlee Bettler, Laryssa Seabra, Diego Tavares, Anne Zhao 
 
 ###Key Concepts
 
