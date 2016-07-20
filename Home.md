@@ -6,7 +6,7 @@
 
 • Our brain uses efficient coding, processing sensory information with the least amount of electrical impulses possible
 
-    o Efficient coding 
+    • Efficient coding 
     
         • Is a term from neuroscience that refers to the process that the brain does in order to transmit sensory information with the minimum number of neurons firing as possible
         
