@@ -8,7 +8,7 @@
 
     o Efficient coding 
     
-        • Is a term from neuroscience that refers to the process that the brain does in order to transmit sensory information with the minimum number of neurons firing as possible.
+        • Is a term from neuroscience that refers to the process that the brain does in order to transmit sensory information with the minimum number of neurons firing as possible
         
     o Evolution
     
@@ -21,7 +21,6 @@
              o Specifically, uses ICA (independent component analysis) to analyze images 
   
         • In the following image, you can compare the real filters and the artificially generated ones from this image of flowers. Some patterns that represent those filters can be seen in this image of the right. Each patch in this picture represents the receptive field filter of a neuron that was fired.
-
 
 
         • When comparing the same filters generated with the ICA algorithm with filters from a non-natural image, which means an image that we were not evolved to process like the first one, you can notice that those patterns cannot be seen in the image of the right. 
