@@ -21,6 +21,7 @@
   
 • In the following image, you can compare the real filters and the artificially generated ones from this image of flowers. Some patterns that represent those filters can be seen in this image of the right. Each patch in this picture represents the receptive field filter of a neuron that was fired.
 
+![Natural Image](https://github.com/diegotavarez/NeuroscienceAndroidApp/blob/master/NeuroscienceApp/Wiki_Images/image_compare.PNG)
 
 • When comparing the same filters generated with the ICA algorithm with filters from a non-natural image, which means an image that we were not evolved to process like the first one, you can notice that those patterns cannot be seen in the image of the right. 
 
@@ -28,6 +29,6 @@
 
 ###Our Goal: Create an app for neuroscience students that illustrates the concepts (i.e. straight-forwardness) of efficient coding algorithms. 
 
-        • This Android app was created based on a PC version written in Python.
+• This Android app was created based on a PC version written in Python.
 
-        •We want to show that the brain uses the same algorithm to process both images and sounds, changing only the input (or stimuli). Using examples for images and sounds and grouping them in categories makes easier to understand efficient coding in the brain. 
+•We want to show that the brain uses the same algorithm to process both images and sounds, changing only the input (or stimuli). Using examples for images and sounds and grouping them in categories makes easier to understand efficient coding in the brain. 
