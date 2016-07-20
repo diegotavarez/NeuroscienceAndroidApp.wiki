@@ -32,3 +32,8 @@
 • This Android app was created based on a PC version written in Python.
 
 •We want to show that the brain uses the same algorithm to process both images and sounds, changing only the input (or stimuli). Using examples for images and sounds and grouping them in categories makes easier to understand efficient coding in the brain. 
+
+###App Flowchart with Screenshots
+
+![Flowchart](https://github.com/diegotavarez/NeuroscienceAndroidApp/blob/master/NeuroscienceApp/Wiki_Images/wireframes_final.jpg)
+
