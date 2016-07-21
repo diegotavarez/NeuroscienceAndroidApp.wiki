@@ -1,6 +1,6 @@
 #Neuroscience Efficient Coding App
 
-##Contributers: Carlee Bettler, Anna Breganholi, Laryssa Seabra, Diego Tavares, Anne Zhao 
+##Contributers: Laryssa Seabra, Diego Tavares, Anna Breganholi, Carlee Bettler, Vinicius Marques, Anne Zhao 
 
 ###Key Concepts
 
@@ -36,4 +36,3 @@
 ###App Flowchart with Screenshots
 
 ![Flowchart](https://github.com/diegotavarez/NeuroscienceAndroidApp/blob/master/Wiki_Images/wireframes_final.jpg)
-
